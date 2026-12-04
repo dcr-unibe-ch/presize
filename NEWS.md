@@ -1,3 +1,7 @@
+## presize 0.3.14
+
+- bug fix: `conf.level` was not passed from `prec_pos_lr` or `prec_neg_lr` to `prec_lr`, so they always returned 95% intervals (see #115)
+
 ## presize 0.3.13
 
 -   Clarification of the `mean` argument in `prec_mean` (see #113)

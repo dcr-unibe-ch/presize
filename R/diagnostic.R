@@ -402,7 +402,7 @@ prec_lr <- function(prev, p1, p2, n = NULL, conf.width = NULL, conf.level = 0.95
 prec_pos_lr <- function(prev, sens, spec,
                         n = NULL, conf.width = NULL, conf.level = 0.95, ...) {
   lr <- prec_lr(prev = prev, p1 = sens, p2 = 1-spec,
-                n = n, conf.width = conf.width, ...)
+                n = n, conf.width = conf.width, conf.level = conf.level, ...)
   lr$method <- sub("likelihood ratios", "positive likelihood ratio", lr$method)
   lr
 }
@@ -415,7 +415,7 @@ prec_pos_lr <- function(prev, sens, spec,
 prec_neg_lr <- function(prev, sens, spec,
                         n = NULL, conf.width = NULL, conf.level = 0.95, ...) {
   lr <- prec_lr(prev = prev, p1 = 1-sens, p2 = spec,
-                n = n, conf.width = conf.width, ...)
+                n = n, conf.width = conf.width, conf.level = conf.level, ...)
   lr$method <- sub("likelihood ratios", "negative likelihood ratio", lr$method)
   lr
 }
